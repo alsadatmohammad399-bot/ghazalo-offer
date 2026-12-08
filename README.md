@@ -2,4 +2,4 @@
 
 Ghazalo selling page (static).
 
-Note: `og.png` is generated, not hand-edited. It is decoded from `og.b64` by the `build-og-image` GitHub Action on every push to main, so to change the WhatsApp preview image, replace `og.b64`, never `og.png`.
+`og.png` is a normal committed file in this repo. Nothing regenerates it and there is no GitHub Action here. To change the WhatsApp preview image, replace `og.png` with a new 1200x630 PNG and update `og.b64` to match.
